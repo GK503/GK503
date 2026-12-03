@@ -5,7 +5,7 @@
 <p>Hand-crafted without AI</p>
 <!-- Live Lanyard Discord Presence -->
 <a href="https://discord.com/users/1279876954081984628">
-  <img src="https://lanyard.cnrad.dev/api/1279876954081984628" alt="Discord Presence">
+  <img src="https://lanyard.cnrad.dev/api/1279876954081984628?bg=161b54&borderRadius=12px&showDisplayName=true&idleMessage=Java%20is%20home%20base" alt="Discord Presence">
 </a>
 <img src="assets/header.svg" alt="GK503 Header" width="100%">
 <img src="assets/panel-about.svg" alt="About Me" width="100%">
