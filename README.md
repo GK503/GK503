@@ -10,10 +10,9 @@
 <a href="https://hackati.me/GK503">
   <img src="assets/panel-activity.svg" alt="Coding Activity" width="100%">
 </a>
-
 <!-- Live Lanyard Discord Presence -->
 <a href="https://discord.com/users/1279876954081984628">
-  <img src="https://raw.githubusercontent.com/GK503/GK503/lanyard-output/lanyard.svg" alt="Discord Presence">
+  <img src="https://lanyard.cnrad.dev/api/1279876954081984628" alt="Discord Presence">
 </a>
 
 <img src="assets/panel-tools.svg" alt="Tools and Milestones" width="100%">
