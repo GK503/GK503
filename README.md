@@ -3,16 +3,15 @@
 <!-- Status Banner / Work in Progress Notice -->
 <p><strong>THIS PROFILE README IS STILL UNDER DEVELOPMENT!</strong></p>
 <p>Hand-crafted without AI</p>
-
+<!-- Live Lanyard Discord Presence -->
+<a href="https://discord.com/users/1279876954081984628">
+  <img src="https://lanyard.cnrad.dev/api/1279876954081984628" alt="Discord Presence">
+</a>
 <img src="assets/header.svg" alt="GK503 Header" width="100%">
 <img src="assets/panel-about.svg" alt="About Me" width="100%">
 
 <a href="https://hackati.me/GK503">
   <img src="assets/panel-activity.svg" alt="Coding Activity" width="100%">
-</a>
-<!-- Live Lanyard Discord Presence -->
-<a href="https://discord.com/users/1279876954081984628">
-  <img src="https://lanyard.cnrad.dev/api/1279876954081984628" alt="Discord Presence">
 </a>
 
 <img src="assets/panel-tools.svg" alt="Tools and Milestones" width="100%">
