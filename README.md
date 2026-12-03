@@ -4,8 +4,9 @@
 <p><strong>THIS PROFILE README IS STILL UNDER DEVELOPMENT!</strong></p>
 <p>Crafted with AI assistance</p>
 
-<!-- Header & Discord Presence grouped tightly to remove gaps -->
-<img src="assets/header.svg" alt="GK503 Header" width="100%"><a href="https://discord.com/users/1279876954081984628"><img src="https://lanyard.cnrad.dev/api/1279876954081984628?bg=161b54&borderRadius=12px&showDisplayName=true&idleMessage=Java%20is%20home%20base" alt="Discord Presence"></a><img src="assets/panel-about.svg" alt="About Me" width="100%">
+<img src="assets/header.svg" alt="GK503 Header" width="100%">
+<a href="https://discord.com/users/1279876954081984628"><img src="https://lanyard.cnrad.dev/api/1279876954081984628?bg=161b54&borderRadius=12px&showDisplayName=true&idleMessage=Java%20is%20home%20base" alt="Discord Presence" width="100%"></a>
+<img src="assets/panel-about.svg" alt="About Me" width="100%">
 
 <a href="https://hackati.me/GK503">
   <img src="assets/panel-activity.svg" alt="Coding Activity" width="100%">
